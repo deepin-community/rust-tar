@@ -1,0 +1,6 @@
+overlay = "."
+uploaders = [
+  "deepin-ci-robot <packages@deepin.org>",
+]
+collapse_features = true
+summary = "tar archive reading/writing library"
