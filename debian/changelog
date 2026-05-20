@@ -1,3 +1,10 @@
+rust-tar (0.4.44-1deepin2) unstable; urgency=medium
+
+  * Fix CVE-2026-33056: prevent symlink-directory collision chmod attack
+    by using symlink_metadata
+
+ -- deepin-ci-robot <packages@deepin.org>  Wed, 20 May 2026 18:30:22 +0800
+
 rust-tar (0.4.44-1deepin1) unstable; urgency=medium
 
   * Fix CVE-2026-33055: unconditionally honor PAX size headers to
