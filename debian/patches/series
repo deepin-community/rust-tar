@@ -1,2 +1,4 @@
 disable-tests.diff
 fix-sparse-test-on-ppc64el.patch
+CVE-2026-33055.patch
+CVE-2026-33056.patch
